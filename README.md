@@ -35,7 +35,7 @@ Copy-Item $env:TEMP\codex-cli-skills\skills\* $env:USERPROFILE\.agents\skills\ -
 
 ## 技能之间如何协作
 
-技能通过 `SKILL.md` 里的 description 自动匹配触发；也可以显式点名（如 `$paper-workflow-orchestrator`）。
+技能通过 `SKILL.md` 里的 description 自动匹配触发，也可以显式点名（如 `$codex-cli-calling`）。
 编排型技能（`*-orchestrator`）会调用其它技能，建议整包安装，不要只装单个。
 
 ## 许可
